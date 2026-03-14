@@ -1,7 +1,7 @@
 import express from "express";
 import { Server } from "socket.io";
 import { engine } from "express-handlebars";
-import productsRouter from "./routes/products.router.js";
+import productsRouter from "./routes/products.router.js"
 import cartsRouter from "./routes/carts.router.js";
 import viewsRouter from "./routes/views.router.js";
 import ProductManager from "./managers/ProductManager.js";
@@ -26,7 +26,7 @@ const httpServer = app.listen(PORT, () => {
 
 const io = new Server(httpServer);
 
-const productManager = new ProductManager("./products.json");
+const productManager = new ProductManager("./product.json");
 
 io.on("connection", async (socket) => {
 
